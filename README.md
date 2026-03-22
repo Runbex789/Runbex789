@@ -38,7 +38,7 @@ compuesta por 3 aplicaciones interconectadas:
 
 | Proyecto                                                                | Descripción                                             | Stack |
 | ----------------------------------------------------------------------- | ------------------------------------------------------- | ----- |
-| [N&G Wedding Lottery](https://github.com/Runbex789/N-G_wedding_lottery) | Aplicación de sorteo para la boda de Neifer y Grabiela. |
+| [N&G Wedding Lottery](https://github.com/Runbex789/N-G_wedding_lottery) | Aplicación de sorteo para la boda de Neifer y Grabiela. | HTML
 
 ---
 
